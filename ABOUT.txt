@@ -1,2 +1,1 @@
-aThis aaaaaaaaafile contains information about taaahe project.aa
-aaaaaaaaaaa
+Hi!This file contains information about the project.
